@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فاركو Farco | تشطيب وبناء وصيانة المنازل في السودان</title>
+<meta name="description" content="شركة فاركو للتشطيب والأنشطة المتعددة: كهرباء، سباكة، نجارة، بناء، دهانات، وتركيب أبواب ونوافذ في أم درمان وبحري والخرطوم وجميع الولايات.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1020;--graphite:#131b2e;--line:#2a3350;--gold:#f2b705;--gold2:#b8860b;--silver:#d5dae3;--paper:#f6f4ee}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Cairo',sans-serif;background:var(--paper);color:var(--navy)}
+.gold-grad{background:linear-gradient(135deg,#ffd84d,var(--gold) 45%,var(--gold2))}
+.btn-gold{background:linear-gradient(135deg,#ffd84d,var(--gold) 50%,var(--gold2));color:var(--navy);font-weight:800;transition:filter .2s}
+.btn-gold:hover{filter:brightness(1.08)}
+.hero{background:linear-gradient(180deg,rgba(10,16,32,.7),rgba(10,16,32,.96)),
+ repeating-linear-gradient(90deg,transparent 0 46px,rgba(242,183,5,.05) 46px 47px),var(--navy)}
+.skyline{position:absolute;inset:auto 0 0 0;height:46%;opacity:.5;pointer-events:none}
+.field{border:1px solid #d9d5c8;background:#fff;border-radius:10px;padding:.7rem .9rem;width:100%;font-weight:600;outline:none}
+.field:focus,.btn-gold:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.thumb{height:190px;display:flex;align-items:center;justify-content:center;font-size:72px;position:relative}
+.card{background:#fff;border:1px solid #e4e0d2;border-radius:16px;overflow:hidden}
+.tag{position:absolute;top:12px;right:12px;background:var(--navy);color:var(--gold);font-size:.75rem;font-weight:700;padding:.2rem .7rem;border-radius:99px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-50" style="background:var(--navy);border-bottom:2px solid var(--gold)">
+ <div class="max-w-6xl mx-auto px-4 h-[68px] flex items-center justify-between gap-4">
+  <a href="#home" class="flex items-center gap-3">
+   <img src="logo.png" alt="شعار فاركو" class="h-11 w-auto" onerror="this.style.display='none'">
+   <span class="text-xl font-black" style="color:var(--gold)">فاركو <span class="text-white text-sm font-semibold">FARCO</span></span>
+  </a>
+  <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-white">
+   <a href="#home" class="hover:text-[#f2b705]">الرئيسية</a>
+   <a href="#works" class="hover:text-[#f2b705]">أعمالنا</a>
+   <a href="#services" class="hover:text-[#f2b705]">خدماتنا</a>
+   <a href="#stats" class="hover:text-[#f2b705]">عن الشركة</a>
+   <a href="#contact" class="hover:text-[#f2b705]">تواصل معنا</a>
+  </nav>
+  <a href="#contact" class="btn-gold rounded-lg px-4 py-2 text-sm">احجز معاينة</a>
+ </div>
+</header>
+
+<!-- البانر + البحث -->
+<section id="home" class="hero relative text-white pt-16 pb-36 overflow-hidden">
+ <svg class="skyline" viewBox="0 0 1200 200" preserveAspectRatio="none" fill="none" stroke="#f2b705" stroke-opacity=".45">
+  <path d="M0 200V150h60V90h50v60h40V60h70v90h50V110h60V40h80v110h50V80h70v70h60V30h90v120h50V100h60v50h60V70h80v130z"/>
+ </svg>
+ <div class="relative max-w-6xl mx-auto px-4">
+  <p class="font-semibold mb-3" style="color:var(--gold)">بناء .. تشطيب .. جودة عالية</p>
+  <h1 class="text-4xl md:text-6xl font-black leading-tight max-w-3xl">لمنزل أجمل <span class="text-white/70">و</span>حياة أفضل</h1>
+  <p class="mt-5 max-w-xl text-lg text-white/80">شركة فاركو للتشطيب والأنشطة المتعددة. كهرباء، سباكة، نجارة، بناء، دهانات، وتركيب أبواب ونوافذ في أم درمان وبحري والخرطوم وجميع الولايات.</p>
+  <div class="mt-7 flex flex-wrap gap-3">
+   <a href="#contact" class="btn-gold rounded-xl px-6 py-3">اطلب استشارة مجانية</a>
+   <a href="https://wa.me/249126776132" target="_blank" rel="noopener" class="rounded-xl px-6 py-3 font-bold border border-white/30 hover:bg-white/10">واتساب</a>
+  </div>
+ </div>
+</section>
+
+<!-- شريط البحث والفلترة -->
+<div class="max-w-5xl mx-auto px-4 -mt-24 relative z-10">
+ <div class="bg-white rounded-2xl shadow-xl p-5 border-t-4" style="border-color:var(--gold)">
+  <div class="grid md:grid-cols-4 gap-3">
+   <input id="q" class="field" placeholder="ابحث عن عمل أو خدمة..." aria-label="بحث">
+   <select id="fService" class="field" aria-label="نوع الخدمة">
+    <option value="">كل الخدمات</option><option>كهرباء</option><option>سباكة</option><option>نجارة</option><option>بناء</option><option>دهانات</option><option>تركيب أبواب ونوافذ</option>
+   </select>
+   <select id="fCity" class="field" aria-label="المدينة">
+    <option value="">كل المناطق</option><option>أم درمان</option><option>بحري</option><option>الخرطوم</option><option>جميع الولايات</option>
+   </select>
+   <button id="searchBtn" class="btn-gold rounded-xl px-4 py-3">ابحث الآن</button>
+  </div>
+ </div>
+</div>
+
+<!-- أحدث الأعمال -->
+<section id="works" class="max-w-6xl mx-auto px-4 pt-16 pb-14">
+ <div class="text-center mb-9">
+  <h2 class="text-3xl font-black">أحدث أعمالنا</h2>
+  <p class="mt-2 text-slate-600">تشطيب وتجهيز وصيانة منازل بإشراف فريق فاركو</p>
+ </div>
+ <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+ <p id="empty" class="hidden text-center py-10 font-bold text-slate-600">لا توجد أعمال مطابقة. غيّر الفلتر أو <a href="#contact" class="underline" style="color:var(--gold2)">اطلب عرضاً مخصصاً</a>.</p>
+</section>
+
+<!-- الخدمات -->
+<section id="services" class="py-14" style="background:#ebe7da">
+ <div class="max-w-6xl mx-auto px-4">
+  <div class="text-center mb-9">
+   <h2 class="text-3xl font-black">خدماتنا</h2>
+   <p class="mt-2 text-slate-600">خبرة .. التزام .. إبداع</p>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5" id="svcGrid"></div>
+  <div class="mt-9 grid sm:grid-cols-3 gap-4 text-center font-bold">
+   <div class="card py-4">جودة مضمونة</div><div class="card py-4">أسعار مناسبة</div><div class="card py-4">تنفيذ في الوقت المحدد</div>
+  </div>
+ </div>
+</section>
+
+<!-- الأرقام -->
+<section id="stats" class="text-white py-14" style="background:var(--navy);border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)">
+ <div class="max-w-5xl mx-auto px-4 grid grid-cols-3 gap-4 text-center">
+  <div><div class="text-4xl md:text-6xl font-black" style="color:var(--gold)">+10</div><div class="mt-1 font-bold">سنوات خبرة</div></div>
+  <div><div class="text-4xl md:text-6xl font-black" style="color:var(--gold)">+300</div><div class="mt-1 font-bold">مشروع منفّذ</div></div>
+  <div><div class="text-4xl md:text-6xl font-black" style="color:var(--gold)">+15</div><div class="mt-1 font-bold">ولاية نخدمها</div></div>
+ </div>
+</section>
+
+<!-- نموذج الاستشارة -->
+<section id="contact" class="max-w-3xl mx-auto px-4 py-16">
+ <div class="rounded-2xl p-7 md:p-10 text-white" style="background:var(--navy);border:2px solid var(--gold2)">
+  <h2 class="text-2xl md:text-3xl font-black text-center">احصل على استشارة مجانية وحجز معاينة</h2>
+  <p class="text-center text-white/75 mt-2 mb-7">أرسل بياناتك وسنفتح لك واتساب برسالة جاهزة</p>
+  <form id="form" class="grid md:grid-cols-2 gap-3 text-[#0a1020]">
+   <input id="name" class="field" placeholder="الاسم الكامل" required>
+   <input id="phone" class="field" placeholder="رقم الهاتف" inputmode="tel" required>
+   <select id="fwork" class="field md:col-span-2" aria-label="العمل المطلوب"></select>
+   <select id="fcity2" class="field md:col-span-2" aria-label="المنطقة"><option>الخرطوم</option><option>أم درمان</option><option>بحري</option><option>ولاية أخرى</option></select>
+   <textarea id="note" rows="3" class="field md:col-span-2" placeholder="تفاصيل إضافية (اختياري)"></textarea>
+   <button class="btn-gold rounded-xl py-3 md:col-span-2 text-lg">أرسل عبر واتساب</button>
+  </form>
+ </div>
+</section>
+
+<!-- الفوتر -->
+<footer class="text-white/80" style="background:var(--navy);border-top:3px solid var(--gold)">
+ <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-sm">
+  <div>
+   <div class="flex items-center gap-3 mb-3">
+    <img src="logo.png" alt="شعار فاركو" class="h-12 w-auto" onerror="this.style.display='none'">
+    <span class="text-xl font-black" style="color:var(--gold)">شركة فاركو</span>
+   </div>
+   <p>للتشطيب والأنشطة المتعددة. فاركو .. اختيارك الأفضل.</p>
+  </div>
+  <div>
+   <h3 class="font-bold text-white mb-3">روابط سريعة</h3>
+   <ul class="space-y-2"><li><a href="#works" class="hover:text-[#f2b705]">أعمالنا</a></li><li><a href="#services" class="hover:text-[#f2b705]">خدماتنا</a></li><li><a href="#contact" class="hover:text-[#f2b705]">احجز معاينة</a></li></ul>
+  </div>
+  <div>
+   <h3 class="font-bold text-white mb-3">تواصل معنا</h3>
+   <p>أم درمان، بحري، الخرطوم وجميع الولايات</p>
+   <p class="mt-2"><a dir="ltr" href="tel:+249126776132" class="font-bold" style="color:var(--gold)">+249 12 677 6132</a></p>
+   <a href="https://wa.me/249126776132" target="_blank" rel="noopener" class="btn-gold inline-block rounded-lg px-4 py-2 mt-3">واتساب</a>
+  </div>
+ </div>
+ <div class="text-center text-xs py-4 border-t" style="border-color:var(--line)">جميع الحقوق محفوظة © شركة فاركو <span id="yr"></span></div>
+</footer>
+
+<script>
+const WA = "249126776132";
+// استبدل الأيقونة بصورة حقيقية: أضف حقل img ثم ضع <img src="..."> داخل .thumb
+const works = [
+ {id:1, t:"دهان فيلا وتجهيز الواجهات", s:"دهانات", c:"الخرطوم", e:"🎨", g:"#f7e7a8,#d9b441", tag:"جديد"},
+ {id:2, t:"تمديدات كهرباء وتركيب لوحات", s:"كهرباء", c:"أم درمان", e:"⚡", g:"#cfd9ee,#8da2cc", tag:"الأكثر طلباً"},
+ {id:3, t:"بناء وتشطيب منزل دورين", s:"بناء", c:"بحري", e:"🏗️", g:"#e6dcc6,#b9a47a", tag:"جديد"},
+ {id:4, t:"سباكة وتمديدات حمامات ومطابخ", s:"سباكة", c:"جميع الولايات", e:"🚿", g:"#cfe6ee,#7fb2c4", tag:"يشمل الولايات"}
+];
+const services = [
+ {t:"نجارة", d:"مطابخ وخزائن وأبواب خشبية بتصميم يناسب بيتك.", e:"🪚"},
+ {t:"تركيب أبواب ونوافذ", d:"توريد وتركيب أبواب ونوافذ بإحكام وضمان.", e:"🚪"},
+ {t:"كهرباء وسباكة", d:"تمديدات وصيانة وفحص بأيدٍ مؤهلة.", e:"🔧"},
+ {t:"بناء ودهانات", d:"من الأساس حتى اللمسة الأخيرة للجدران.", e:"🧱"}
+];
+const $ = id => document.getElementById(id);
+const fwork = $("fwork");
+fwork.innerHTML = '<option value="">اختر العمل المطلوب</option>' +
+ ["كهرباء","سباكة","نجارة","بناء","دهانات","تركيب أبواب ونوافذ"].map(s=>`<option value="خدمة: ${s}">خدمة: ${s}</option>`).join("") +
+ works.map(w=>`<option value="${w.t}" data-id="${w.id}">${w.t}</option>`).join("");
+
+function render(list){
+ $("grid").innerHTML = list.map(w=>`
+  <article class="card flex flex-col">
+   <div class="thumb" style="background:linear-gradient(135deg,${w.g})" role="img" aria-label="${w.s}">
+    <span class="tag">${w.tag}</span>${w.e}
+   </div>
+   <div class="p-4 flex flex-col flex-1">
+    <h3 class="font-black leading-snug">${w.t}</h3>
+    <p class="text-sm text-slate-600 mt-1">${w.s} · ${w.c}</p>
+    <div class="mt-auto pt-4 grid gap-2">
+     <button onclick="book(${w.id})" class="btn-gold rounded-lg py-2 text-sm">احجز معاينة الآن</button>
+     <button onclick="book(${w.id},true)" class="rounded-lg py-2 text-sm font-bold border" style="border-color:var(--gold2);color:var(--gold2)">واتساب مباشرة</button>
+    </div>
+   </div>
+  </article>`).join("");
+ $("empty").classList.toggle("hidden", list.length>0);
+}
+function filter(){
+ const q=$("q").value.trim(), s=$("fService").value, c=$("fCity").value;
+ render(works.filter(w=>
+  (!q || (w.t+w.s+w.c).includes(q)) &&
+  (!s || w.s===s || (s==="تركيب أبواب ونوافذ" && false)) &&
+  (!c || w.c===c || w.c==="جميع الولايات")));
+}
+["q","fService","fCity"].forEach(i=>$(i).addEventListener("input",filter));
+$("searchBtn").addEventListener("click",()=>{filter();$("works").scrollIntoView()});
+
+function book(id,direct){
+ const w = works.find(x=>x.id===id);
+ if(direct){
+  window.open(`https://wa.me/${WA}?text=`+encodeURIComponent(`السلام عليكم، أرغب في حجز معاينة لـ: ${w.t} (${w.c})`),"_blank");
+  return;
+ }
+ fwork.value = w.t;
+ $("fcity2").value = ["أم درمان","بحري","الخرطوم"].includes(w.c) ? w.c : "ولاية أخرى";
+ $("contact").scrollIntoView();
+ setTimeout(()=>$("name").focus({preventScroll:true}),600);
+}
+$("form").addEventListener("submit",e=>{
+ e.preventDefault();
+ const msg = `السلام عليكم، أرغب في استشارة وحجز معاينة.\nالاسم: ${$("name").value}\nالهاتف: ${$("phone").value}\nالعمل المطلوب: ${fwork.value||"غير محدد"}\nالمنطقة: ${$("fcity2").value}\nتفاصيل: ${$("note").value||"-"}`;
+ window.open(`https://wa.me/${WA}?text=`+encodeURIComponent(msg),"_blank");
+});
+
+$("svcGrid").innerHTML = services.map(x=>`
+ <div class="card p-5 text-center">
+  <div class="text-5xl mb-3">${x.e}</div>
+  <h3 class="font-black text-lg">${x.t}</h3>
+  <p class="text-sm text-slate-600 mt-2">${x.d}</p>
+  <button onclick="fwork.value='خدمة: ${x.t.split(' ')[0]}';$('contact').scrollIntoView()" class="mt-4 text-sm font-bold underline" style="color:var(--gold2)">اطلب الخدمة</button>
+ </div>`).join("");
+
+$("yr").textContent = new Date().getFullYear();
+render(works);
+</script>
+</body>
+</html>
